@@ -1,0 +1,18 @@
+
+# Local and generated files
+.vs/
+[Bb]in/
+[Oo]bj/
+**/nbproject/private/
+**/build/
+**/dist/
+*.user
+*.suo
+*.pubxml
+**/Properties/PublishProfiles/
+**/Properties/ServiceDependencies/
+.env
+.env.*
+appsettings.Local.json
+*.pfx
+*.publishsettings
